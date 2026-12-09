@@ -1,0 +1,16 @@
+Jenkinsfile
+  h_497a1e41a54aad 4-5
+解决镜像下载插件的问题.txt
+  h_497a1e41a54aad 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.7",
+  "base_commit_sha": "1af35cd57cbcec93b666f5a9615e8dc8ffe64e1a",
+  "prompts": {},
+  "humans": {
+    "h_497a1e41a54aad": {
+      "author": "l00625767 <liangjiayan4@huawei.com>"
+    }
+  }
+}
