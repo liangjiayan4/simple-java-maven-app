@@ -1,0 +1,19 @@
+# 导出并拆分证书链
+openssl s_client -connect mirrors.updates.jenkins.io:443 \
+  -servername mirrors.updates.jenkins.io -showcerts </dev/null 2>/dev/null \
+  | awk '/BEGIN CERTIFICATE/{i++} i>0' \
+  | csplit -s -z -f /tmp/m- - '/BEGIN CERTIFICATE/' '{*}'
+
+# 全部导入
+for f in /tmp/m-*; do
+  keytool -importcert -trustcacerts -noprompt \
+    -alias "mirror-$(basename $f)" \
+    -file "$f" -cacerts -storepass changeit
+done
+
+keytool -list -cacerts -storepass changeit | grep mirror
+
+
+
+docker cp crazy_brattain:/opt/java/openjdk/lib/security/cacerts C:\Users\l00625767\Desktop\cacerts
+-v "$(pwd)/cacerts:/opt/java/openjdk/lib/security/cacerts" `
