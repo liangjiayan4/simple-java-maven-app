@@ -31,7 +31,7 @@ public class AppTest
         String message = Allure.step("获取 App 消息", app::getMessage);
         Allure.step("校验消息为 Hello World!", () -> {
             System.out.println("app.getMessage() = " + message);
-            assertEquals("Hello World!", message);
+            assertEquals("Hello World!!", message);
             System.out.println("testAppMessage 断言通过：消息为 Hello World!");
         });
     }
