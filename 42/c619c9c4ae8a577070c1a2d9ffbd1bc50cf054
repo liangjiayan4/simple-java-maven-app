@@ -1,0 +1,22 @@
+src/test/java/com/mycompany/app/AllureLogExtension.java
+  s_530fbc3cfe379c::t_f7208aac958412 1-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.7",
+  "base_commit_sha": "42c619c9c4ae8a577070c1a2d9ffbd1bc50cf054",
+  "prompts": {},
+  "sessions": {
+    "s_530fbc3cfe379c": {
+      "agent_id": {
+        "tool": "codeagentcli",
+        "id": "30e7c53e-9d0f-4ed6-806f-edbd3bce7ebc",
+        "model": "deepseek-v4.1-flash-1017"
+      },
+      "human_author": "l00625767 <liangjiayan4@huawei.com>",
+      "custom_attributes": {
+        "snap_trace_ids": "[\"ce298c66-a77a-4e2f-b590-95e0dc5bd2c4\",\"95991791-67ec-4459-a142-d2d88e16bb23\"]"
+      }
+    }
+  }
+}
