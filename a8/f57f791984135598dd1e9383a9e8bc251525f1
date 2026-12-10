@@ -1,0 +1,25 @@
+pom.xml
+  s_521f74d6346fb9::t_b25d58a3783275 89-96
+src/test/java/com/mycompany/app/AppTest.java
+  s_521f74d6346fb9::t_283fa7105b8af2 15-22,28-34
+  s_521f74d6346fb9::t_8c89f59518f291 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.7",
+  "base_commit_sha": "a8f57f791984135598dd1e9383a9e8bc251525f1",
+  "prompts": {},
+  "sessions": {
+    "s_521f74d6346fb9": {
+      "agent_id": {
+        "tool": "codeagentcli",
+        "id": "244d8c96-a998-49f3-a3fe-b0502fa27648",
+        "model": "deepseek-v4.1-flash-1017"
+      },
+      "human_author": "l00625767 <liangjiayan4@huawei.com>",
+      "custom_attributes": {
+        "snap_trace_ids": "[\"e0381ffb-10d9-4dee-92b1-9916f4e1842b\",\"bd81271f-5b31-4601-b80d-f1f4571bae00\",\"cca4e7a9-0ceb-41a1-a8af-205b44f4220b\",\"be1d4cda-9f36-43b7-b264-665f6fc5f5c0\",\"a3192789-e3c3-4f6c-a93c-e6fe8b89b430\"]"
+      }
+    }
+  }
+}
