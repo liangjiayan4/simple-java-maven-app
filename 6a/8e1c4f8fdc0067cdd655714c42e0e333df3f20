@@ -1,0 +1,33 @@
+pom.xml
+  s_521f74d6346fb9::t_b423395fd876eb 13-14
+  s_521f74d6346fb9::t_b0e3f81a8d0438 15-17
+  h_497a1e41a54aad 18-20,79-88
+.fixbot-mcp-server/port.txt
+  h_497a1e41a54aad 1
+Jenkinsfile
+  h_497a1e41a54aad 30-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.7",
+  "base_commit_sha": "6a8e1c4f8fdc0067cdd655714c42e0e333df3f20",
+  "prompts": {},
+  "humans": {
+    "h_497a1e41a54aad": {
+      "author": "l00625767 <liangjiayan4@huawei.com>"
+    }
+  },
+  "sessions": {
+    "s_521f74d6346fb9": {
+      "agent_id": {
+        "tool": "codeagentcli",
+        "id": "244d8c96-a998-49f3-a3fe-b0502fa27648",
+        "model": "deepseek-v4.1-flash-1017"
+      },
+      "human_author": "l00625767 <liangjiayan4@huawei.com>",
+      "custom_attributes": {
+        "snap_trace_ids": "[\"e0381ffb-10d9-4dee-92b1-9916f4e1842b\"]"
+      }
+    }
+  }
+}
