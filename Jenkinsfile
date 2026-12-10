@@ -27,4 +27,14 @@ pipeline {
             }
         }
     }
+
+    post {
+        always {
+            // always 保证测试失败时也能生成报告
+            allure includeProperties: false,
+                  jdk: '',
+                  commandline: 'Allure',
+                  results: [[path: 'target/allure-results']]
+        }
+    }
 }
