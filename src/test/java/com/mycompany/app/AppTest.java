@@ -2,12 +2,14 @@ package com.mycompany.app;
 
 import io.qameta.allure.Allure;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
  * Unit test for simple App.
  */
+@ExtendWith(AllureLogExtension.class)
 public class AppTest
 {
     @Test
