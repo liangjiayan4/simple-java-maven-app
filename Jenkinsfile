@@ -13,7 +13,11 @@ pipeline {
         }
         stage('Test') {
             steps {
-                sh 'mvn test -Dgroups=${level}'
+                if (${level} == 'full') {
+                    sh 'mvn test
+                } else {
+                    sh 'mvn test -Dgroups=${level}'
+                }
             }
             post {
                 always {
