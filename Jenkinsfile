@@ -13,7 +13,7 @@ pipeline {
         }
         stage('Test') {
             steps {
-                sh 'mvn test ${level}'
+                sh 'mvn test -Dgroups=${level}'
             }
             post {
                 always {
