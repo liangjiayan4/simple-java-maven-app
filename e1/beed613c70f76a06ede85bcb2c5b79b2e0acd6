@@ -1,0 +1,14 @@
+src/test/java/com/mycompany/app/AppTest.java
+  h_497a1e41a54aad 4,14,16,29-30,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.7",
+  "base_commit_sha": "e1beed613c70f76a06ede85bcb2c5b79b2e0acd6",
+  "prompts": {},
+  "humans": {
+    "h_497a1e41a54aad": {
+      "author": "l00625767 <liangjiayan4@huawei.com>"
+    }
+  }
+}
