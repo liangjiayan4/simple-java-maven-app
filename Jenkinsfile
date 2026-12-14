@@ -14,7 +14,7 @@ pipeline {
         stage('Test') {
             steps {
                 script {
-                    if (${level} == 'full') {
+                    if (params.level == 'full') {
                         sh 'mvn test'
                     } else {
                         sh 'mvn test -Dgroups=${level}'
